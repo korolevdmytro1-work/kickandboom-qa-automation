@@ -118,6 +118,8 @@ When a test fails, CI should retain:
 
 Tests should run against a stable test environment whenever possible. Tests against production must avoid changing real user or business data.
 
+GitHub Actions runs the cross-browser landing-page test. Unity WebGL launch tests run locally because GitHub-hosted headless Linux runners do not provide a reliable GPU/WebGL environment.
+
 ## 2. Key Test Scenarios
 
 ### Scenario 1: Landing Page Loads Successfully
